@@ -1,0 +1,28 @@
+# Causal Explainability System - Requirements
+# This file lists all dependencies for the extended mental health risk prediction system.
+
+# Core ML & Data
+pandas>=1.3.0
+numpy>=1.20.0
+scikit-learn>=1.0.0
+joblib>=1.0.0
+
+# Explainability & Causality (Phase 1-3)
+dice-ml>=0.10.0  # Counterfactual explanations
+pgmpy>=0.1.21    # Bayesian Networks & Causal Discovery
+
+# Web & Dashboard
+streamlit>=1.0.0
+plotly>=5.0.0
+
+# API & Environment
+python-dotenv>=0.19.0
+google-generativeai>=0.3.0
+
+# Optional: Advanced causal discovery
+bnlearn>=0.7.0  # Alternative to pgmpy for structure learning
+
+# Development & Testing (optional)
+pytest>=6.0.0
+black>=22.0.0
+flake8>=4.0.0

@@ -1,0 +1,60 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Editors / IDE
+.vscode/
+.idea/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.tox/
+.cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+.env.*
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Local artifacts (add as needed)
+*.sav
+*.h5
+*.ckpt
+*.pkl
+user_history.json
+balanced_stress_model.pkl
+StressLevelDataset.csv
+autotrain_dataset.csv
+explainability_cache/
+*.png
+*.ipynb
